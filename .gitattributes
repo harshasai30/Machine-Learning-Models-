@@ -1,0 +1,4 @@
+ML_Datasets/*.csv filter=lfs diff=lfs merge=lfs -text
+ML_MODELS/**/*.csv filter=lfs diff=lfs merge=lfs -text
+ML_MODELS/**/*.pkl filter=lfs diff=lfs merge=lfs -text
+ML_MODELS/**/*.ipynb filter=lfs diff=lfs merge=lfs -text
